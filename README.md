@@ -1,4 +1,5 @@
-# AW-Med — Gestion clinique (PWA)
+# Les Cliniques Prix-Dents — Gestion clinique (PWA)
+« Vos dents ont un prix »
 Build by KonbitTech · HTML/JS/CSS · offline-first · Firebase Auth + Firestore (sync auto)
 
 ## Déploiement Netlify
